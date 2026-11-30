@@ -37,10 +37,10 @@ I build AI agents. By day: production agents that grade, moderate, and analyse a
 - Public research code: [openEnvRL](https://github.com/palindromeRice/openEnvRL), [capl](https://github.com/palindromeRice/capl), [quake2-llm-decompile](https://github.com/palindromeRice/quake2-llm-decompile)
 - Full machine-readable index: [llms.txt](https://palindromerice.github.io/llms.txt)
 <!-- agent-stats:start -->
-- Updated: 2026-11-29, covering the last 12 months, public and private work
-- Contributions: 1197; commits: 772; pull requests: 151; repositories owned: 54
-- Streak: current 0 days, longest 7 days
-- Busiest weekday: Friday; peak commit hour: 00:00 IST
+- Updated: 2026-11-30, covering the last 12 months, public and private work
+- Contributions: 1279; commits: 842; pull requests: 163; repositories owned: 54
+- Streak: current 2 days, longest 7 days
+- Busiest weekday: Friday; peak commit hour: 20:00 IST
 - Languages by code size: Python 75%, JavaScript 10%, TeX 9%, HTML 2%
 <!-- agent-stats:end -->
 
